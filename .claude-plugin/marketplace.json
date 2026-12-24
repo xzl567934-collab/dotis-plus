@@ -1,8 +1,8 @@
 {
   "name": "aidot",
-  "description": "Dotis Plus Connector for AI agents",
+  "description": "dotis-plus for AI agents",
   "owner": { "name": "AiDot Development Team" },
   "plugins": [
-    { "name": "dotis-plus", "source": "./plugins/dotis-plus", "description": "Control AiDot lights and create lighting effects with Dotis Plus" }
+    { "name": "dotis-plus", "source": "./plugins/dotis-plus", "description": "Control AiDot lights and create lighting effects with dotis-plus" }
   ]
 }
