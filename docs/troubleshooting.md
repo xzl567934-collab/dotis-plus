@@ -5,6 +5,7 @@
 | Marketplace unavailable | Check that [the repository](https://github.com/xzl567934-collab/dotis-plus) opens while signed out and that you entered the owner and repository name without a branch or folder. |
 | Add or Connect is missing | Ask your organization administrator to enable the marketplace and connector. Each user signs in separately. |
 | Server unreachable | Confirm the plugin points to `https://ai-pre-us-app-api.aidot.com/mcp`. The service operator should check HTTPS, network access from the agent and OAuth discovery. |
+| No region appears below the password field on the AiDot sign-in page | Remove the `dotis-plus` connector, add it again, then select **Connect** to retry sign-in. |
 | Authorization fails or loops | Select **OAuth** and the client option marked **(CIMD)**. Check your AiDot account, then disconnect and reconnect once. |
 | Connected but tools are missing | Enable dotis-plus under **+ → Connectors** and start a new chat. |
 | No devices returned | Check that the same AiDot account has a linked, supported light. An empty result confirms a tool response but does not verify access to your light. |
