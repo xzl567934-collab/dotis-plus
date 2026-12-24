@@ -5,7 +5,7 @@
 | Marketplace unavailable | Check that [the repository](https://github.com/xzl567934-collab/dotis-plus-claude) opens while signed out and that you entered the owner and repository name without a branch or folder. |
 | Add or Connect is missing | Ask your organization administrator to enable the marketplace and connector. Each user signs in separately. |
 | Server unreachable | Confirm the plugin points to `https://ai-pre-us-app-api.aidot.com/mcp`. The service operator should check HTTPS, network access from Anthropic and OAuth discovery. |
-| Authorization fails or loops | Check the AiDot account, disconnect and reconnect once. If the problem persists, the operator should check the issuer, callback, client authentication and refresh token logs. See [OAuth checks](oauth.md). |
+| Authorization fails or loops | Confirm that **OAuth** and **Claude’s OAuth client (CIMD)** are selected. Check your AiDot account, then disconnect and reconnect once. |
 | Connected but tools are missing | Enable Dotis Plus under **+ → Connectors** and start a new chat. |
 | No devices returned | Check that the same AiDot account has a linked, supported light. An empty result confirms a tool response but does not verify access to your light. |
 | Permission denied | Review the consent screen. If the requested access is missing, contact the operator. Never paste credentials into chat. |
