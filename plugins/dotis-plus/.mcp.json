@@ -1,1 +1,12 @@
-{ "mcpServers": { "dotis-plus": { "type": "http", "url": "https://ai-pre-us-app-api.aidot.com/mcp" } } }
+{
+  "mcpServers": {
+    "dotis-plus-us": {
+      "type": "http",
+      "url": "https://ai-prod-us-app-api.arnoo.com/mcp"
+    },
+    "dotis-plus-eu": {
+      "type": "http",
+      "url": "https://ai-prod-eu-app-api.arnoo.com/mcp"
+    }
+  }
+}
